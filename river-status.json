@@ -1,12 +1,12 @@
 {
   "station": "Y531201001",
-  "checked_at": "2026-12-02T01:02:17.119686Z",
+  "checked_at": "2026-12-02T03:22:00.727134Z",
   "source_available": true,
   "last": {
-    "time": "2026-12-02T00:00:00Z",
-    "mm": 1362.0,
-    "prior_time": "2026-12-01T23:00:00Z",
-    "prior_mm": 1365.0,
+    "time": "2026-12-02T03:00:00Z",
+    "mm": 1354.0,
+    "prior_time": "2026-12-02T02:00:00Z",
+    "prior_mm": 1358.0,
     "source": "Hub'Eau"
   }
 }
