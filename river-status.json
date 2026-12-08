@@ -1,12 +1,12 @@
 {
   "station": "Y531201001",
-  "checked_at": "2026-12-08T10:30:31.488849Z",
+  "checked_at": "2026-12-08T11:31:23.855148Z",
   "source_available": true,
   "last": {
-    "time": "2026-12-08T10:00:00Z",
-    "mm": 1280.0,
-    "prior_time": "2026-12-08T09:00:00Z",
-    "prior_mm": 1280.0,
-    "source": "Vigicrues"
+    "time": "2026-12-08T11:00:00Z",
+    "mm": 1277.0,
+    "prior_time": "2026-12-08T10:00:00Z",
+    "prior_mm": 1276.0,
+    "source": "Hub'Eau"
   }
 }
