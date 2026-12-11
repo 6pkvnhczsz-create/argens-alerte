@@ -1,7 +1,7 @@
 {
   "station": "Y531201001",
-  "checked_at": "2026-12-10T23:14:01.187301Z",
-  "source_available": true,
+  "checked_at": "2026-12-11T00:21:16.151302Z",
+  "source_available": false,
   "last": {
     "time": "2026-12-10T23:00:00Z",
     "mm": 1239.0,
